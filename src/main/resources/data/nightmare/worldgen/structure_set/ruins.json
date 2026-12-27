@@ -1,0 +1,42 @@
+{
+  "structures": [
+    {
+      "structure": "nightmare:house",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:tower",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:graveyard",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:chapel",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:lab",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:bunker",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:camp",
+      "weight": 1
+    },
+    {
+      "structure": "nightmare:altar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 4,
+    "salt": 55120931
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmare",
+  "version": "${version}",
+  "name": "Nightmare - Kẻ Rỗng",
+  "description": "Một thực thể săn đuổi người chơi.",
+  "license": "MIT",
+  "icon": "assets/nightmare/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nightmare.Nightmare"
+    ],
+    "client": [
+      "com.nightmare.client.NightmareClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
